@@ -1,4 +1,8 @@
-# 🕵️ QA Agent Pro - The "AI Tester" for Claude & Cursor
+<div align="center">
+  <img src="logo.png" alt="QA Agent Pro Logo" width="200"/>
+  <h1>🕵️ QA Agent Pro</h1>
+  <p><strong>The "AI Tester" for Claude & Cursor</strong></p>
+</div>
 
 > **Stop testing manually. Let AI do the boring work.**
 
@@ -49,6 +53,10 @@ Your AI gains these superpowers:
 This tool is available for:
 - **Personal Use:** Free for open source projects.
 - **Commercial License:** $49 (Lifetime access).
+
+[![Buy License](https://img.shields.io/badge/Buy_License-$29-green?style=for-the-badge)](https://samuverse7.gumroad.com/l/fjhfd)
+
+> **Corporate/Agency Use:** If you are using this tool to test client websites or commercial products, you must purchase a license.
 
 ## 🧪 Try the Demo
 
